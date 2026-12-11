@@ -2,7 +2,7 @@
 
 영상을 보면서 녹음하고, 설명한 장면을 MP4·SRT로 내보내는 맥 앱입니다.
 
-[macOS용 내려받기 — Apple Silicon 0.1.0](https://github.com/jkf87/narrrec-releases/releases/latest/download/NarrRec-0.1.0-arm64.dmg) · [사용법](https://narrrec.netlify.app)
+[macOS용 내려받기 — Apple Silicon 0.1.1](https://github.com/jkf87/narrrec-releases/releases/latest/download/NarrRec-0.1.1-arm64.dmg) · [사용법](https://narrrec.netlify.app)
 
 1. DMG를 열고 NarrRec.app을 응용 프로그램으로 끌어 놓습니다.
 2. 처음 열 때 막히면 시스템 설정 → 개인정보 보호 및 보안 → 「그래도 열기」를 누릅니다. 개발자 인증서와 공증이 없는 임시 서명 앱입니다.
